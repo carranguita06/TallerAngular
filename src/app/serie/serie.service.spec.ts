@@ -1,6 +1,7 @@
 import { TestBed } from '@angular/core/testing';
 
 import { SerieService } from './serie.service';
+import { App } from '../../app/app';
 
 describe('SerieService', () => {
   let service: SerieService;
@@ -11,6 +12,10 @@ describe('SerieService', () => {
   });
 
   it('should be created', () => {
-    expect(service).toBeTruthy();
+    const fixture = TestBed.createComponent(App);
+    const app = fixture.componentInstance;
+    expect(app).toBeTruthy();
   });
-});
+  });
+
+

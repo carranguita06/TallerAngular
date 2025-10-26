@@ -1,18 +1,18 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
-import { ListSeriesComponent } from './list-series';
+import { ListSeries } from './list-series';
 
 describe('ListSeries', () => {
-  let component: ListSeriesComponent;
-  let fixture: ComponentFixture<ListSeriesComponent>;
+  let component: ListSeries;
+  let fixture: ComponentFixture<ListSeries>;
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      declarations: [ListSeriesComponent]
+      declarations: [ListSeries]
     })
     .compileComponents();
 
-    fixture = TestBed.createComponent(ListSeriesComponent);
+    fixture = TestBed.createComponent(ListSeries);
     component = fixture.componentInstance;
     fixture.detectChanges();
   });
